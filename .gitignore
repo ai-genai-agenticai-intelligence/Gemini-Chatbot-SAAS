@@ -7,3 +7,6 @@ __pycache__/
 backend/__pycache__/
 SaaS-Deployment/
 .DS_Store
+
+# Ignore local backend venv
+backend/myenv/
